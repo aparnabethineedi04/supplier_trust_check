@@ -1,0 +1,4 @@
+data/raw/*.zip
+data/interim/
+__pycache__/
+.pytest_cache/
