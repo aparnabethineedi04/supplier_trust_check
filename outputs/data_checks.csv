@@ -1,0 +1,12 @@
+check,result
+"2020 copy, rows",1992170
+"2020 copy, repeated company numbers",0
+"2020 copy, registration date missing",2525
+"2020 copy, registration date after 2020-01-31",2
+"2020 copy, accounts dated after 2020-01-31",0
+"2020 copy, active company with paid up capital of 0",16098
+"2020 copy, active company without any accounts",279640
+"2026 copy, rows",3192604
+"2026 copy, repeated company numbers",0
+"2026 copy, status missing",0
+Struck off in 2020 but active in 2026,5372

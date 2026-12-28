@@ -1,0 +1,33 @@
+{
+  "name": "Supplier risk",
+  "dataColors": [
+    "#2A78A8",
+    "#A3264A",
+    "#DDA02B",
+    "#A9B6BD",
+    "#7D8E98",
+    "#DDA9B7",
+    "#9CC1D8",
+    "#8A6414"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#23292D",
+  "tableAccent": "#16384C",
+  "good": "#2A78A8",
+  "bad": "#A3264A",
+  "neutral": "#DDA02B",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#23292D"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#16384C"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#23292D"
+    }
+  }
+}

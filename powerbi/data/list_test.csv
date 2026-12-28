@@ -1,0 +1,29 @@
+method,checks,closures_found,low,high,closures_in_list
+Points score,50,20.7,15.0,27.0,127.06
+Points score,100,32.45,25.0,40.0,127.06
+Points score,150,43.98,35.0,53.0,127.06
+Points score,200,54.35,44.0,65.0,127.06
+Points score,300,69.35,57.0,82.0,127.06
+Points score,400,84.51,70.0,98.05,127.06
+Points score,500,98.9,84.0,114.0,127.06
+Late accounts first,50,17.28,12.0,23.0,127.06
+Late accounts first,100,28.39,21.0,36.0,127.06
+Late accounts first,150,34.63,26.0,44.0,127.06
+Late accounts first,200,40.12,31.0,50.0,127.06
+Late accounts first,300,50.89,40.0,62.0,127.06
+Late accounts first,400,61.65,50.0,74.0,127.06
+Late accounts first,500,72.65,59.95,86.0,127.06
+Smallest capital first,50,8.66,5.0,13.0,127.06
+Smallest capital first,100,17.64,12.0,24.0,127.06
+Smallest capital first,150,26.36,19.0,34.0,127.06
+Smallest capital first,200,35.13,27.0,44.0,127.06
+Smallest capital first,300,53.01,42.0,64.0,127.06
+Smallest capital first,400,70.68,58.0,84.0,127.06
+Smallest capital first,500,88.15,74.0,102.0,127.06
+Random,50,6.43,3.0,10.0,127.06
+Random,100,12.83,8.0,18.0,127.06
+Random,150,19.16,13.0,26.0,127.06
+Random,200,25.41,18.0,33.0,127.06
+Random,300,38.09,29.0,48.0,127.06
+Random,400,50.74,40.0,62.0,127.06
+Random,500,63.55,51.95,76.0,127.06

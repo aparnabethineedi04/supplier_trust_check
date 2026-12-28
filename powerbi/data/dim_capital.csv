@@ -1,0 +1,5 @@
+capital_id,capital,capital_points
+1,Up to ₹1 lakh,3
+2,₹1 to 10 lakh,2
+3,₹10 lakh to 1 crore,1
+4,Above ₹1 crore,0

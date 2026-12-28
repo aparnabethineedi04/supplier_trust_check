@@ -1,0 +1,5 @@
+model,all_companies,typical_year_known,typical_year_left_out,worst_year_left_out
+Machine learning,0.8052,0.7703,0.7611,0.4567
+Points score,0.7214,0.7101,0.7101,0.5459
+Accounts only,0.6398,0.6755,0.6755,0.5218
+Capital only,0.6389,0.5683,0.5683,0.5323

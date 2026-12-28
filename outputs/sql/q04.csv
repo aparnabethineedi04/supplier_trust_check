@@ -1,0 +1,14 @@
+state,companies,closed_percent,expected_percent,difference
+Karnataka,76957,17.0,14.9,2.1
+Haryana,35059,16.2,15.3,0.9
+West Bengal,123366,9.9,9.1,0.8
+Delhi,196452,12.3,11.8,0.5
+Tamil Nadu,77191,13.2,12.8,0.4
+Telangana,63881,14.3,13.9,0.4
+Uttar Pradesh,77694,16.0,15.9,0.1
+Gujarat,62829,10.6,10.8,-0.2
+Bihar,23154,17.2,17.5,-0.3
+Madhya Pradesh,24064,12.3,12.8,-0.5
+Rajasthan,37010,11.4,12.0,-0.6
+Maharashtra,226564,10.9,12.4,-1.5
+Kerala,33197,12.5,14.3,-1.7

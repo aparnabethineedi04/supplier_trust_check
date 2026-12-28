@@ -1,0 +1,13 @@
+fact,group,companies,closed
+Accounts,Up to date,367693,0.0663
+Accounts,"Under 2 years, none yet",89415,0.2113
+Accounts,One year behind,46421,0.2253
+Accounts,Two years behind,14326,0.4469
+Accounts,Three or more years behind,16760,0.0547
+Accounts,Never filed,46571,0.2726
+Paid up capital,Up to ₹1 lakh,296692,0.177
+Paid up capital,₹1 to 10 lakh,133580,0.1193
+Paid up capital,₹10 lakh to 1 crore,95846,0.0443
+Paid up capital,Above ₹1 crore,55068,0.0188
+Age,10 years or more,216167,0.0552
+Age,Under 10 years,365019,0.1693

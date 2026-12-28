@@ -1,0 +1,1001 @@
+check_first,supplier,state_id,accounts,paid_up_capital,age_years,points,closed,status_2026
+1,Supplier 0264,3,Two years behind,Up to ₹1 lakh,6,7,1,Closed
+2,Supplier 0066,7,Two years behind,Up to ₹1 lakh,6,7,0,Active
+3,Supplier 0326,1,Two years behind,Up to ₹1 lakh,8,7,1,Closed
+4,Supplier 0398,1,Two years behind,Up to ₹1 lakh,3,7,0,Active
+5,Supplier 0042,2,Two years behind,Up to ₹1 lakh,6,7,1,Closed
+6,Supplier 0289,4,Two years behind,Up to ₹1 lakh,3,7,1,Closed
+7,Supplier 0052,3,Two years behind,Up to ₹1 lakh,4,7,1,Closed
+8,Supplier 0972,1,Two years behind,Up to ₹1 lakh,8,7,1,Closed
+9,Supplier 0783,6,Two years behind,Up to ₹1 lakh,5,7,1,Closed
+10,Supplier 0887,2,One year behind,Up to ₹1 lakh,9,6,0,Other
+11,Supplier 0247,17,Two years behind,₹1 to 10 lakh,5,6,1,Closed
+12,Supplier 0626,5,One year behind,Up to ₹1 lakh,9,6,1,Closed
+13,Supplier 0855,10,One year behind,Up to ₹1 lakh,2,6,1,Closed
+14,Supplier 0733,2,One year behind,Up to ₹1 lakh,2,6,0,Active
+15,Supplier 0218,1,Two years behind,Up to ₹1 lakh,12,6,0,Active
+16,Supplier 0571,1,One year behind,Up to ₹1 lakh,6,6,0,Active
+17,Supplier 0331,11,One year behind,Up to ₹1 lakh,5,6,1,Closed
+18,Supplier 0267,17,One year behind,Up to ₹1 lakh,2,6,0,Active
+19,Supplier 0697,7,One year behind,Up to ₹1 lakh,3,6,0,Active
+20,Supplier 0382,2,One year behind,Up to ₹1 lakh,3,6,0,Active
+21,Supplier 0240,7,One year behind,Up to ₹1 lakh,4,6,1,Closed
+22,Supplier 0237,7,One year behind,Up to ₹1 lakh,2,6,0,Active
+23,Supplier 0992,14,One year behind,Up to ₹1 lakh,2,6,0,Active
+24,Supplier 0795,2,One year behind,Up to ₹1 lakh,3,6,1,Closed
+25,Supplier 0994,3,One year behind,Up to ₹1 lakh,3,6,0,Active
+26,Supplier 0312,1,One year behind,Up to ₹1 lakh,8,6,0,Active
+27,Supplier 0433,2,One year behind,Up to ₹1 lakh,5,6,1,Closed
+28,Supplier 0092,1,One year behind,Up to ₹1 lakh,3,6,0,Active
+29,Supplier 0095,1,One year behind,Up to ₹1 lakh,2,6,0,Active
+30,Supplier 0145,1,One year behind,Up to ₹1 lakh,3,6,0,Active
+31,Supplier 0349,2,One year behind,Up to ₹1 lakh,3,6,0,Active
+32,Supplier 0731,1,One year behind,Up to ₹1 lakh,2,6,0,Active
+33,Supplier 0206,10,Two years behind,₹1 to 10 lakh,8,6,0,Active
+34,Supplier 0261,7,One year behind,Up to ₹1 lakh,8,6,0,Active
+35,Supplier 0726,3,One year behind,Up to ₹1 lakh,8,6,1,Closed
+36,Supplier 0557,1,One year behind,Up to ₹1 lakh,2,6,0,Active
+37,Supplier 0604,11,Two years behind,₹1 to 10 lakh,6,6,1,Closed
+38,Supplier 0378,1,One year behind,Up to ₹1 lakh,7,6,0,Active
+39,Supplier 0502,8,One year behind,Up to ₹1 lakh,2,6,0,Active
+40,Supplier 0375,2,One year behind,Up to ₹1 lakh,6,6,0,Active
+41,Supplier 0233,2,One year behind,Up to ₹1 lakh,2,6,0,Active
+42,Supplier 0564,7,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+43,Supplier 0354,4,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+44,Supplier 0938,6,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+45,Supplier 0024,8,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+46,Supplier 0565,11,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+47,Supplier 0418,2,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+48,Supplier 0309,16,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+49,Supplier 0096,10,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+50,Supplier 0444,2,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+51,Supplier 0573,2,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+52,Supplier 0090,8,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+53,Supplier 0210,4,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+54,Supplier 0658,5,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+55,Supplier 0947,1,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+56,Supplier 0550,4,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+57,Supplier 0865,4,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+58,Supplier 0657,11,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+59,Supplier 0493,2,"Under 2 years, none yet",Up to ₹1 lakh,1,5,1,Closed
+60,Supplier 0143,6,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+61,Supplier 0146,3,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+62,Supplier 0480,7,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+63,Supplier 0703,16,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+64,Supplier 0981,4,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+65,Supplier 0199,3,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+66,Supplier 0329,10,"Under 2 years, none yet",Up to ₹1 lakh,1,5,1,Closed
+67,Supplier 0748,1,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+68,Supplier 0536,1,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+69,Supplier 0547,2,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+70,Supplier 0358,4,One year behind,₹1 to 10 lakh,8,5,0,Active
+71,Supplier 0416,1,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+72,Supplier 0373,6,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+73,Supplier 0811,6,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+74,Supplier 0451,1,One year behind,Up to ₹1 lakh,31,5,0,Active
+75,Supplier 0002,1,One year behind,₹1 to 10 lakh,4,5,0,Active
+76,Supplier 0699,2,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+77,Supplier 0355,1,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+78,Supplier 0932,19,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+79,Supplier 0193,6,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+80,Supplier 0127,1,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+81,Supplier 0599,2,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+82,Supplier 0357,4,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+83,Supplier 0177,4,One year behind,₹1 to 10 lakh,7,5,1,Closed
+84,Supplier 0488,11,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+85,Supplier 0086,3,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+86,Supplier 0497,3,Two years behind,₹10 lakh to 1 crore,9,5,0,Active
+87,Supplier 0662,6,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+88,Supplier 0484,1,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+89,Supplier 0125,2,One year behind,₹1 to 10 lakh,9,5,0,Active
+90,Supplier 0952,17,One year behind,₹1 to 10 lakh,3,5,0,Active
+91,Supplier 0100,5,One year behind,Up to ₹1 lakh,12,5,0,Active
+92,Supplier 0168,1,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+93,Supplier 0667,10,One year behind,₹1 to 10 lakh,3,5,1,Closed
+94,Supplier 0606,6,One year behind,₹1 to 10 lakh,3,5,0,Active
+95,Supplier 0739,4,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+96,Supplier 0910,1,One year behind,Up to ₹1 lakh,11,5,0,Active
+97,Supplier 0162,2,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+98,Supplier 0030,6,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+99,Supplier 0837,4,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+100,Supplier 0929,7,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+101,Supplier 0420,3,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+102,Supplier 0323,6,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+103,Supplier 0967,3,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+104,Supplier 0203,8,One year behind,₹1 to 10 lakh,2,5,0,Active
+105,Supplier 0998,1,One year behind,₹1 to 10 lakh,4,5,0,Active
+106,Supplier 0905,14,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+107,Supplier 0670,8,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+108,Supplier 0552,1,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+109,Supplier 0013,4,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+110,Supplier 0144,9,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+111,Supplier 0833,7,Two years behind,₹10 lakh to 1 crore,9,5,0,Active
+112,Supplier 0076,16,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+113,Supplier 0562,10,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+114,Supplier 0018,13,One year behind,₹1 to 10 lakh,2,5,1,Closed
+115,Supplier 0386,1,Two years behind,₹1 to 10 lakh,51,5,0,Active
+116,Supplier 0087,7,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+117,Supplier 0437,2,"Under 2 years, none yet",Up to ₹1 lakh,1,5,1,Closed
+118,Supplier 0456,6,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+119,Supplier 0122,4,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+120,Supplier 0422,15,One year behind,Up to ₹1 lakh,11,5,1,Closed
+121,Supplier 0273,4,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+122,Supplier 0675,2,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+123,Supplier 0251,14,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+124,Supplier 0897,13,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+125,Supplier 0875,4,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+126,Supplier 0419,7,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+127,Supplier 0368,6,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+128,Supplier 0927,14,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+129,Supplier 0533,1,"Under 2 years, none yet",Up to ₹1 lakh,1,5,1,Closed
+130,Supplier 0504,4,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+131,Supplier 0646,4,One year behind,₹1 to 10 lakh,2,5,0,Active
+132,Supplier 0245,5,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+133,Supplier 0050,3,One year behind,₹1 to 10 lakh,9,5,0,Active
+134,Supplier 0516,3,One year behind,₹1 to 10 lakh,6,5,0,Active
+135,Supplier 0442,7,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+136,Supplier 0799,11,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+137,Supplier 0673,21,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+138,Supplier 0039,9,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+139,Supplier 0912,1,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+140,Supplier 0180,8,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+141,Supplier 0870,13,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+142,Supplier 0656,16,One year behind,₹1 to 10 lakh,3,5,1,Closed
+143,Supplier 0077,1,One year behind,₹1 to 10 lakh,8,5,0,Active
+144,Supplier 0861,2,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+145,Supplier 0434,3,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+146,Supplier 0475,1,One year behind,Up to ₹1 lakh,33,5,0,Active
+147,Supplier 0613,11,Two years behind,₹1 to 10 lakh,22,5,0,Active
+148,Supplier 0399,2,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+149,Supplier 0999,14,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+150,Supplier 0441,9,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+151,Supplier 0512,4,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+152,Supplier 0852,13,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+153,Supplier 0081,14,One year behind,Up to ₹1 lakh,10,5,0,Active
+154,Supplier 0019,1,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+155,Supplier 0483,3,One year behind,₹1 to 10 lakh,4,5,0,Active
+156,Supplier 0718,7,"Under 2 years, none yet",Up to ₹1 lakh,1,5,1,Closed
+157,Supplier 0951,1,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+158,Supplier 0130,7,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+159,Supplier 0160,3,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+160,Supplier 0410,7,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+161,Supplier 0067,1,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+162,Supplier 0004,5,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+163,Supplier 0902,1,"Under 2 years, none yet",Up to ₹1 lakh,1,5,1,Closed
+164,Supplier 0187,11,One year behind,₹1 to 10 lakh,7,5,0,Active
+165,Supplier 0988,4,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+166,Supplier 0618,2,One year behind,Up to ₹1 lakh,14,5,1,Closed
+167,Supplier 0020,20,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+168,Supplier 0291,2,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+169,Supplier 0950,13,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+170,Supplier 0789,2,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+171,Supplier 0587,3,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+172,Supplier 0872,8,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+173,Supplier 0283,1,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+174,Supplier 0538,10,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+175,Supplier 0698,1,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+176,Supplier 0099,6,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+177,Supplier 0990,1,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+178,Supplier 0091,6,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+179,Supplier 0011,15,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+180,Supplier 0610,19,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+181,Supplier 0258,1,"Under 2 years, none yet",Up to ₹1 lakh,1,5,0,Active
+182,Supplier 0804,2,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+183,Supplier 0113,14,"Under 2 years, none yet",Up to ₹1 lakh,0,5,1,Closed
+184,Supplier 0094,10,"Under 2 years, none yet",Up to ₹1 lakh,0,5,0,Active
+185,Supplier 0241,5,Up to date,Up to ₹1 lakh,6,4,0,Active
+186,Supplier 0352,1,Up to date,Up to ₹1 lakh,2,4,0,Active
+187,Supplier 0639,2,Up to date,Up to ₹1 lakh,3,4,0,Active
+188,Supplier 0277,3,Up to date,Up to ₹1 lakh,1,4,0,Active
+189,Supplier 0027,11,"Under 2 years, none yet",₹1 to 10 lakh,1,4,0,Active
+190,Supplier 0961,4,Never filed,Up to ₹1 lakh,3,4,0,Active
+191,Supplier 0611,6,Never filed,Up to ₹1 lakh,2,4,1,Closed
+192,Supplier 0918,4,Up to date,Up to ₹1 lakh,4,4,0,Active
+193,Supplier 0117,4,Up to date,Up to ₹1 lakh,8,4,0,Active
+194,Supplier 0324,2,One year behind,₹10 lakh to 1 crore,2,4,0,Active
+195,Supplier 0188,2,Never filed,Up to ₹1 lakh,2,4,0,Active
+196,Supplier 0299,2,Up to date,Up to ₹1 lakh,1,4,1,Closed
+197,Supplier 0409,3,Never filed,Up to ₹1 lakh,3,4,1,Closed
+198,Supplier 0954,5,"Under 2 years, none yet",₹1 to 10 lakh,1,4,0,Active
+199,Supplier 0503,1,Up to date,Up to ₹1 lakh,3,4,0,Active
+200,Supplier 0313,5,Up to date,Up to ₹1 lakh,7,4,0,Active
+201,Supplier 0341,10,Up to date,Up to ₹1 lakh,1,4,0,Active
+202,Supplier 0107,6,Up to date,Up to ₹1 lakh,1,4,1,Closed
+203,Supplier 0006,20,Up to date,Up to ₹1 lakh,4,4,0,Active
+204,Supplier 0785,9,Never filed,Up to ₹1 lakh,3,4,0,Active
+205,Supplier 0924,2,"Under 2 years, none yet",₹1 to 10 lakh,0,4,1,Closed
+206,Supplier 0219,4,Never filed,Up to ₹1 lakh,4,4,0,Active
+207,Supplier 0710,13,One year behind,₹1 to 10 lakh,20,4,0,Active
+208,Supplier 0296,2,Never filed,Up to ₹1 lakh,2,4,1,Closed
+209,Supplier 0412,1,Up to date,Up to ₹1 lakh,8,4,0,Active
+210,Supplier 0085,2,Up to date,Up to ₹1 lakh,1,4,0,Active
+211,Supplier 0071,2,Up to date,Up to ₹1 lakh,3,4,0,Active
+212,Supplier 0356,2,Up to date,Up to ₹1 lakh,4,4,1,Closed
+213,Supplier 0135,7,Up to date,Up to ₹1 lakh,1,4,0,Active
+214,Supplier 0958,4,Up to date,Up to ₹1 lakh,5,4,0,Active
+215,Supplier 0995,2,Up to date,Up to ₹1 lakh,9,4,1,Closed
+216,Supplier 0173,6,Up to date,Up to ₹1 lakh,4,4,0,Active
+217,Supplier 0566,1,Up to date,Up to ₹1 lakh,2,4,0,Active
+218,Supplier 0750,14,Up to date,Up to ₹1 lakh,3,4,1,Closed
+219,Supplier 0353,1,Up to date,Up to ₹1 lakh,9,4,0,Active
+220,Supplier 0949,1,Up to date,Up to ₹1 lakh,2,4,0,Active
+221,Supplier 0376,12,"Under 2 years, none yet",₹1 to 10 lakh,0,4,1,Closed
+222,Supplier 0068,2,"Under 2 years, none yet",₹1 to 10 lakh,0,4,0,Active
+223,Supplier 0814,4,Up to date,Up to ₹1 lakh,1,4,0,Active
+224,Supplier 0738,2,Never filed,Up to ₹1 lakh,2,4,1,Closed
+225,Supplier 0652,7,Up to date,Up to ₹1 lakh,4,4,0,Active
+226,Supplier 0190,12,Up to date,Up to ₹1 lakh,9,4,0,Active
+227,Supplier 0344,4,Up to date,Up to ₹1 lakh,2,4,0,Active
+228,Supplier 0498,2,"Under 2 years, none yet",₹1 to 10 lakh,1,4,0,Active
+229,Supplier 0072,1,Up to date,Up to ₹1 lakh,9,4,0,Active
+230,Supplier 0116,7,"Under 2 years, none yet",₹1 to 10 lakh,1,4,0,Active
+231,Supplier 0616,4,Up to date,Up to ₹1 lakh,6,4,0,Active
+232,Supplier 0946,1,Up to date,Up to ₹1 lakh,1,4,0,Active
+233,Supplier 0546,13,"Under 2 years, none yet",₹1 to 10 lakh,1,4,0,Active
+234,Supplier 0993,11,"Under 2 years, none yet",₹1 to 10 lakh,0,4,0,Active
+235,Supplier 0046,1,Up to date,Up to ₹1 lakh,7,4,0,Active
+236,Supplier 0347,1,Up to date,Up to ₹1 lakh,6,4,0,Active
+237,Supplier 0823,1,Up to date,Up to ₹1 lakh,2,4,0,Active
+238,Supplier 0192,1,Up to date,Up to ₹1 lakh,5,4,0,Active
+239,Supplier 0713,2,"Under 2 years, none yet",₹1 to 10 lakh,0,4,0,Active
+240,Supplier 0632,6,One year behind,₹1 to 10 lakh,32,4,1,Closed
+241,Supplier 0679,1,Up to date,Up to ₹1 lakh,2,4,0,Active
+242,Supplier 0720,2,Three or more years behind,Up to ₹1 lakh,9,4,0,Active
+243,Supplier 0759,5,Up to date,Up to ₹1 lakh,1,4,0,Active
+244,Supplier 0229,2,Up to date,Up to ₹1 lakh,9,4,1,Closed
+245,Supplier 0964,2,One year behind,₹1 to 10 lakh,33,4,0,Active
+246,Supplier 0937,1,Up to date,Up to ₹1 lakh,2,4,0,Active
+247,Supplier 0581,9,Up to date,Up to ₹1 lakh,1,4,0,Active
+248,Supplier 0482,5,Never filed,Up to ₹1 lakh,3,4,0,Active
+249,Supplier 0776,4,Up to date,Up to ₹1 lakh,2,4,0,Active
+250,Supplier 0764,3,Up to date,Up to ₹1 lakh,7,4,0,Active
+251,Supplier 0043,16,Never filed,Up to ₹1 lakh,2,4,1,Closed
+252,Supplier 0771,2,Never filed,Up to ₹1 lakh,3,4,0,Active
+253,Supplier 0490,1,Up to date,Up to ₹1 lakh,1,4,0,Active
+254,Supplier 0839,4,Never filed,Up to ₹1 lakh,3,4,0,Active
+255,Supplier 0798,5,"Under 2 years, none yet",₹1 to 10 lakh,1,4,0,Active
+256,Supplier 0709,4,Up to date,Up to ₹1 lakh,4,4,0,Active
+257,Supplier 0507,4,Up to date,Up to ₹1 lakh,1,4,0,Active
+258,Supplier 0666,4,"Under 2 years, none yet",₹1 to 10 lakh,1,4,0,Active
+259,Supplier 0159,2,Never filed,Up to ₹1 lakh,2,4,1,Closed
+260,Supplier 0438,3,Up to date,Up to ₹1 lakh,6,4,0,Active
+261,Supplier 0607,3,Up to date,Up to ₹1 lakh,6,4,1,Closed
+262,Supplier 0515,7,Up to date,Up to ₹1 lakh,2,4,0,Active
+263,Supplier 0249,2,Up to date,Up to ₹1 lakh,8,4,0,Other
+264,Supplier 0417,17,Up to date,Up to ₹1 lakh,2,4,0,Active
+265,Supplier 0914,3,Up to date,Up to ₹1 lakh,7,4,0,Active
+266,Supplier 0851,4,Never filed,Up to ₹1 lakh,4,4,0,Active
+267,Supplier 0201,1,Up to date,Up to ₹1 lakh,8,4,0,Active
+268,Supplier 0232,1,Up to date,Up to ₹1 lakh,7,4,0,Active
+269,Supplier 0822,3,Up to date,Up to ₹1 lakh,6,4,0,Active
+270,Supplier 0772,8,Up to date,Up to ₹1 lakh,3,4,0,Active
+271,Supplier 0457,1,Up to date,Up to ₹1 lakh,3,4,1,Closed
+272,Supplier 0617,1,Up to date,Up to ₹1 lakh,1,4,0,Active
+273,Supplier 0308,7,Never filed,Up to ₹1 lakh,2,4,1,Closed
+274,Supplier 0996,2,Up to date,Up to ₹1 lakh,8,4,0,Active
+275,Supplier 0136,22,Two years behind,₹10 lakh to 1 crore,26,4,0,Active
+276,Supplier 0700,8,Up to date,Up to ₹1 lakh,6,4,1,Closed
+277,Supplier 0007,2,Up to date,Up to ₹1 lakh,3,4,0,Active
+278,Supplier 0104,6,Up to date,Up to ₹1 lakh,3,4,0,Active
+279,Supplier 0330,9,Up to date,Up to ₹1 lakh,6,4,0,Active
+280,Supplier 0297,3,Up to date,Up to ₹1 lakh,3,4,0,Active
+281,Supplier 0928,13,"Under 2 years, none yet",₹1 to 10 lakh,1,4,1,Closed
+282,Supplier 0899,2,Up to date,Up to ₹1 lakh,2,4,0,Active
+283,Supplier 0064,8,Up to date,Up to ₹1 lakh,7,4,0,Active
+284,Supplier 0895,10,Up to date,Up to ₹1 lakh,4,4,0,Active
+285,Supplier 0184,2,Up to date,Up to ₹1 lakh,3,4,0,Active
+286,Supplier 0220,2,Up to date,Up to ₹1 lakh,9,4,0,Active
+287,Supplier 0796,11,"Under 2 years, none yet",₹1 to 10 lakh,1,4,0,Active
+288,Supplier 0265,9,Up to date,Up to ₹1 lakh,6,4,0,Active
+289,Supplier 0879,1,"Under 2 years, none yet",₹1 to 10 lakh,0,4,0,Active
+290,Supplier 0315,2,Up to date,Up to ₹1 lakh,1,4,0,Active
+291,Supplier 0802,8,Up to date,Up to ₹1 lakh,3,4,0,Active
+292,Supplier 0342,7,Up to date,Up to ₹1 lakh,4,4,0,Active
+293,Supplier 0643,2,Up to date,Up to ₹1 lakh,9,4,0,Active
+294,Supplier 0942,14,Never filed,Up to ₹1 lakh,2,4,0,Active
+295,Supplier 0311,1,Up to date,Up to ₹1 lakh,1,4,0,Active
+296,Supplier 0809,2,Up to date,Up to ₹1 lakh,1,4,0,Active
+297,Supplier 0544,5,Up to date,Up to ₹1 lakh,2,4,1,Closed
+298,Supplier 0102,1,Up to date,Up to ₹1 lakh,1,4,0,Active
+299,Supplier 0760,6,Up to date,Up to ₹1 lakh,3,4,0,Active
+300,Supplier 0663,6,Never filed,Up to ₹1 lakh,2,4,0,Active
+301,Supplier 0288,1,Up to date,Up to ₹1 lakh,6,4,0,Active
+302,Supplier 0149,12,Up to date,Up to ₹1 lakh,1,4,0,Active
+303,Supplier 0017,1,Up to date,Up to ₹1 lakh,8,4,0,Active
+304,Supplier 0524,7,Up to date,Up to ₹1 lakh,6,4,1,Closed
+305,Supplier 0741,10,Up to date,Up to ₹1 lakh,4,4,1,Closed
+306,Supplier 0705,6,Never filed,Up to ₹1 lakh,2,4,1,Closed
+307,Supplier 0195,1,Up to date,Up to ₹1 lakh,3,4,0,Other
+308,Supplier 0694,4,Never filed,Up to ₹1 lakh,3,4,0,Active
+309,Supplier 0191,10,Up to date,Up to ₹1 lakh,4,4,0,Active
+310,Supplier 0505,1,Up to date,Up to ₹1 lakh,7,4,0,Active
+311,Supplier 0874,2,Never filed,Up to ₹1 lakh,2,4,0,Active
+312,Supplier 0001,1,Up to date,Up to ₹1 lakh,2,4,0,Active
+313,Supplier 0848,1,Up to date,Up to ₹1 lakh,1,4,0,Active
+314,Supplier 0586,8,Up to date,Up to ₹1 lakh,6,4,0,Active
+315,Supplier 0322,1,One year behind,₹10 lakh to 1 crore,8,4,0,Active
+316,Supplier 0481,1,One year behind,₹10 lakh to 1 crore,7,4,0,Active
+317,Supplier 0808,3,Up to date,Up to ₹1 lakh,9,4,0,Active
+318,Supplier 0936,7,Up to date,Up to ₹1 lakh,6,4,0,Active
+319,Supplier 0115,4,Up to date,Up to ₹1 lakh,1,4,0,Active
+320,Supplier 0243,4,Three or more years behind,Up to ₹1 lakh,4,4,0,Active
+321,Supplier 0337,7,Up to date,Up to ₹1 lakh,1,4,0,Active
+322,Supplier 0630,11,Up to date,Up to ₹1 lakh,2,4,0,Active
+323,Supplier 0178,1,Up to date,Up to ₹1 lakh,1,4,0,Active
+324,Supplier 0545,1,Up to date,Up to ₹1 lakh,6,4,0,Active
+325,Supplier 0888,11,Up to date,Up to ₹1 lakh,7,4,0,Active
+326,Supplier 0578,7,"Under 2 years, none yet",₹1 to 10 lakh,0,4,0,Active
+327,Supplier 0778,1,Up to date,Up to ₹1 lakh,4,4,0,Active
+328,Supplier 0608,24,Up to date,Up to ₹1 lakh,1,4,0,Active
+329,Supplier 0155,7,Never filed,Up to ₹1 lakh,3,4,0,Active
+330,Supplier 0057,5,Never filed,Up to ₹1 lakh,4,4,0,Active
+331,Supplier 0869,2,Up to date,Up to ₹1 lakh,6,4,0,Active
+332,Supplier 0395,6,Up to date,Up to ₹1 lakh,1,4,0,Active
+333,Supplier 0634,1,Up to date,Up to ₹1 lakh,6,4,0,Active
+334,Supplier 0645,8,Up to date,Up to ₹1 lakh,2,4,1,Closed
+335,Supplier 0878,4,"Under 2 years, none yet",₹1 to 10 lakh,1,4,0,Active
+336,Supplier 0803,1,Up to date,Up to ₹1 lakh,1,4,0,Active
+337,Supplier 0583,4,One year behind,₹1 to 10 lakh,11,4,0,Active
+338,Supplier 0627,2,"Under 2 years, none yet",₹1 to 10 lakh,0,4,0,Active
+339,Supplier 0735,1,Never filed,Up to ₹1 lakh,3,4,0,Active
+340,Supplier 0374,4,Up to date,Up to ₹1 lakh,2,4,0,Active
+341,Supplier 0307,1,Never filed,Up to ₹1 lakh,9,4,0,Active
+342,Supplier 0681,3,One year behind,₹10 lakh to 1 crore,8,4,0,Active
+343,Supplier 0391,1,Up to date,Up to ₹1 lakh,5,4,1,Closed
+344,Supplier 0940,15,Up to date,Up to ₹1 lakh,6,4,0,Active
+345,Supplier 0979,1,Up to date,Up to ₹1 lakh,7,4,0,Active
+346,Supplier 0429,1,Up to date,Up to ₹1 lakh,3,4,1,Closed
+347,Supplier 0832,1,"Under 2 years, none yet",₹1 to 10 lakh,0,4,0,Active
+348,Supplier 0629,1,Up to date,Up to ₹1 lakh,8,4,0,Active
+349,Supplier 0128,2,Up to date,Up to ₹1 lakh,3,4,0,Active
+350,Supplier 0268,5,Up to date,Up to ₹1 lakh,1,4,0,Active
+351,Supplier 0836,14,Up to date,Up to ₹1 lakh,3,4,0,Active
+352,Supplier 0447,5,"Under 2 years, none yet",₹1 to 10 lakh,1,4,0,Active
+353,Supplier 0721,4,One year behind,₹1 to 10 lakh,19,4,0,Active
+354,Supplier 0593,2,Up to date,Up to ₹1 lakh,3,4,0,Active
+355,Supplier 0276,12,"Under 2 years, none yet",₹1 to 10 lakh,0,4,1,Closed
+356,Supplier 0953,6,Up to date,Up to ₹1 lakh,9,4,0,Active
+357,Supplier 0403,2,Up to date,Up to ₹1 lakh,7,4,0,Active
+358,Supplier 0501,2,Up to date,Up to ₹1 lakh,7,4,0,Active
+359,Supplier 0813,9,Never filed,Up to ₹1 lakh,3,4,0,Active
+360,Supplier 0810,7,"Under 2 years, none yet",₹1 to 10 lakh,0,4,0,Active
+361,Supplier 0425,1,Never filed,Up to ₹1 lakh,4,4,0,Active
+362,Supplier 0138,9,Up to date,Up to ₹1 lakh,2,4,0,Active
+363,Supplier 0141,3,Up to date,Up to ₹1 lakh,2,4,0,Active
+364,Supplier 0894,3,Up to date,Up to ₹1 lakh,6,4,0,Active
+365,Supplier 0255,4,"Under 2 years, none yet",₹1 to 10 lakh,0,4,0,Active
+366,Supplier 0492,1,Never filed,Up to ₹1 lakh,2,4,1,Closed
+367,Supplier 0509,9,Up to date,Up to ₹1 lakh,5,4,0,Active
+368,Supplier 0843,15,Never filed,Up to ₹1 lakh,3,4,0,Active
+369,Supplier 0506,2,Up to date,Up to ₹1 lakh,2,4,0,Active
+370,Supplier 0782,2,Up to date,Up to ₹1 lakh,3,4,0,Active
+371,Supplier 0973,2,Up to date,Up to ₹1 lakh,6,4,0,Active
+372,Supplier 0906,10,Up to date,Up to ₹1 lakh,1,4,0,Active
+373,Supplier 0945,17,Up to date,Up to ₹1 lakh,1,4,0,Active
+374,Supplier 0753,2,Up to date,Up to ₹1 lakh,8,4,0,Active
+375,Supplier 0568,4,Up to date,Up to ₹1 lakh,2,4,0,Active
+376,Supplier 0179,2,Up to date,Up to ₹1 lakh,6,4,0,Active
+377,Supplier 0846,1,Up to date,Up to ₹1 lakh,1,4,0,Active
+378,Supplier 0518,2,Up to date,Up to ₹1 lakh,1,4,0,Active
+379,Supplier 0209,3,Up to date,Up to ₹1 lakh,6,4,0,Active
+380,Supplier 0684,8,Up to date,Up to ₹1 lakh,9,4,0,Active
+381,Supplier 0560,7,One year behind,₹1 to 10 lakh,22,4,1,Closed
+382,Supplier 0708,14,Up to date,Up to ₹1 lakh,3,4,0,Active
+383,Supplier 0845,7,Never filed,Up to ₹1 lakh,2,4,1,Closed
+384,Supplier 0023,2,Up to date,Up to ₹1 lakh,3,4,0,Active
+385,Supplier 0884,2,One year behind,₹10 lakh to 1 crore,3,4,0,Active
+386,Supplier 0365,7,Up to date,Up to ₹1 lakh,8,4,0,Active
+387,Supplier 0598,1,Up to date,Up to ₹1 lakh,1,4,0,Active
+388,Supplier 0890,5,Never filed,Up to ₹1 lakh,3,4,0,Active
+389,Supplier 0744,16,Up to date,Up to ₹1 lakh,3,4,0,Active
+390,Supplier 0364,2,Up to date,Up to ₹1 lakh,1,4,0,Active
+391,Supplier 0381,1,Up to date,Up to ₹1 lakh,4,4,0,Active
+392,Supplier 0221,3,Up to date,Up to ₹1 lakh,7,4,0,Active
+393,Supplier 0078,4,Never filed,Up to ₹1 lakh,2,4,1,Closed
+394,Supplier 0558,5,Up to date,Up to ₹1 lakh,5,4,0,Active
+395,Supplier 0722,1,Up to date,Up to ₹1 lakh,9,4,0,Active
+396,Supplier 0689,1,Up to date,Up to ₹1 lakh,6,4,0,Active
+397,Supplier 0934,5,"Under 2 years, none yet",₹1 to 10 lakh,0,4,0,Active
+398,Supplier 0777,1,Up to date,Up to ₹1 lakh,5,4,0,Active
+399,Supplier 0619,2,Up to date,Up to ₹1 lakh,2,4,0,Active
+400,Supplier 0205,2,Up to date,Up to ₹1 lakh,9,4,0,Active
+401,Supplier 0714,5,Up to date,Up to ₹1 lakh,7,4,0,Active
+402,Supplier 0724,7,Up to date,Up to ₹1 lakh,1,4,0,Active
+403,Supplier 0920,11,Up to date,Up to ₹1 lakh,2,4,0,Active
+404,Supplier 0366,11,Up to date,Up to ₹1 lakh,9,4,0,Active
+405,Supplier 0989,8,Up to date,Up to ₹1 lakh,8,4,0,Active
+406,Supplier 0310,4,Up to date,Up to ₹1 lakh,1,4,0,Active
+407,Supplier 0494,4,Up to date,Up to ₹1 lakh,3,4,0,Active
+408,Supplier 0933,6,One year behind,₹1 to 10 lakh,34,4,0,Active
+409,Supplier 0528,4,Up to date,Up to ₹1 lakh,5,4,0,Active
+410,Supplier 0734,1,Up to date,Up to ₹1 lakh,7,4,0,Active
+411,Supplier 0059,7,Up to date,Up to ₹1 lakh,5,4,0,Active
+412,Supplier 0896,5,Up to date,Up to ₹1 lakh,3,4,0,Active
+413,Supplier 0321,2,Up to date,Up to ₹1 lakh,6,4,0,Active
+414,Supplier 0479,14,Up to date,Up to ₹1 lakh,2,4,0,Active
+415,Supplier 0213,4,Up to date,Up to ₹1 lakh,4,4,0,Active
+416,Supplier 0158,2,Up to date,Up to ₹1 lakh,5,4,0,Active
+417,Supplier 0790,8,Up to date,Up to ₹1 lakh,9,4,0,Active
+418,Supplier 0692,1,"Under 2 years, none yet",₹1 to 10 lakh,1,4,0,Active
+419,Supplier 0840,10,Up to date,Up to ₹1 lakh,7,4,0,Active
+420,Supplier 0963,6,Up to date,Up to ₹1 lakh,1,4,0,Active
+421,Supplier 0695,1,Up to date,Up to ₹1 lakh,8,4,0,Active
+422,Supplier 0553,1,Up to date,Up to ₹1 lakh,5,4,1,Closed
+423,Supplier 0794,3,"Under 2 years, none yet",₹1 to 10 lakh,0,4,1,Closed
+424,Supplier 0346,8,Up to date,Up to ₹1 lakh,1,4,0,Active
+425,Supplier 0572,4,Never filed,Up to ₹1 lakh,3,4,0,Active
+426,Supplier 0383,1,Up to date,Up to ₹1 lakh,7,4,0,Active
+427,Supplier 0101,1,Never filed,Up to ₹1 lakh,2,4,1,Closed
+428,Supplier 0917,1,Up to date,Up to ₹1 lakh,7,4,0,Active
+429,Supplier 0857,1,Up to date,Up to ₹1 lakh,3,4,0,Active
+430,Supplier 0773,10,Up to date,Up to ₹1 lakh,8,4,0,Active
+431,Supplier 0601,2,Up to date,Up to ₹1 lakh,8,4,0,Active
+432,Supplier 0147,2,Up to date,Up to ₹1 lakh,7,4,0,Active
+433,Supplier 0231,6,Up to date,Up to ₹1 lakh,2,4,1,Closed
+434,Supplier 0549,3,Up to date,Up to ₹1 lakh,7,4,0,Active
+435,Supplier 0854,5,"Under 2 years, none yet",₹1 to 10 lakh,0,4,0,Active
+436,Supplier 0570,2,Up to date,Up to ₹1 lakh,1,4,0,Active
+437,Supplier 0745,7,"Under 2 years, none yet",₹1 to 10 lakh,1,4,0,Active
+438,Supplier 0983,3,Up to date,Up to ₹1 lakh,9,4,0,Other
+439,Supplier 0749,2,Never filed,Up to ₹1 lakh,3,4,0,Active
+440,Supplier 0693,1,Up to date,Up to ₹1 lakh,2,4,0,Active
+441,Supplier 0660,4,Up to date,Up to ₹1 lakh,6,4,1,Closed
+442,Supplier 0140,1,Never filed,Up to ₹1 lakh,2,4,1,Closed
+443,Supplier 0093,12,Up to date,Up to ₹1 lakh,2,4,0,Active
+444,Supplier 0903,1,Up to date,Up to ₹1 lakh,2,4,0,Active
+445,Supplier 0044,3,Up to date,Up to ₹1 lakh,6,4,0,Active
+446,Supplier 0319,16,"Under 2 years, none yet",₹1 to 10 lakh,0,4,1,Closed
+447,Supplier 0098,3,Up to date,Up to ₹1 lakh,1,4,0,Active
+448,Supplier 0421,2,Up to date,Up to ₹1 lakh,8,4,0,Active
+449,Supplier 0271,23,Never filed,Up to ₹1 lakh,3,4,0,Active
+450,Supplier 0775,1,Up to date,Up to ₹1 lakh,7,4,0,Active
+451,Supplier 0883,4,Up to date,Up to ₹1 lakh,7,4,0,Active
+452,Supplier 0083,5,One year behind,₹1 to 10 lakh,14,4,0,Active
+453,Supplier 0496,2,Never filed,Up to ₹1 lakh,2,4,1,Closed
+454,Supplier 0063,10,Up to date,Up to ₹1 lakh,1,4,0,Active
+455,Supplier 0016,7,Up to date,Up to ₹1 lakh,1,4,0,Active
+456,Supplier 0818,1,Up to date,Up to ₹1 lakh,3,4,0,Active
+457,Supplier 0968,6,Never filed,Up to ₹1 lakh,4,4,1,Closed
+458,Supplier 0926,4,Up to date,Up to ₹1 lakh,1,4,0,Active
+459,Supplier 0244,2,Up to date,Up to ₹1 lakh,1,4,0,Active
+460,Supplier 0036,8,One year behind,₹10 lakh to 1 crore,6,4,1,Closed
+461,Supplier 0110,1,Up to date,Up to ₹1 lakh,2,4,1,Closed
+462,Supplier 0974,13,Never filed,Up to ₹1 lakh,2,4,1,Closed
+463,Supplier 0859,2,Up to date,Up to ₹1 lakh,3,4,0,Active
+464,Supplier 0254,1,Up to date,Up to ₹1 lakh,2,4,0,Active
+465,Supplier 0770,2,Up to date,Up to ₹1 lakh,8,4,0,Active
+466,Supplier 0600,2,Never filed,Up to ₹1 lakh,3,4,0,Active
+467,Supplier 0916,1,Up to date,Up to ₹1 lakh,6,4,0,Active
+468,Supplier 0913,7,Up to date,Up to ₹1 lakh,9,4,0,Other
+469,Supplier 0834,21,"Under 2 years, none yet",₹1 to 10 lakh,0,4,0,Active
+470,Supplier 0725,7,Up to date,Up to ₹1 lakh,4,4,0,Active
+471,Supplier 0465,2,Up to date,Up to ₹1 lakh,1,4,0,Active
+472,Supplier 0035,9,Up to date,Up to ₹1 lakh,4,4,0,Active
+473,Supplier 0844,9,Never filed,Up to ₹1 lakh,4,4,0,Active
+474,Supplier 0454,6,Up to date,Up to ₹1 lakh,2,4,0,Active
+475,Supplier 0791,1,Up to date,Up to ₹1 lakh,3,4,0,Active
+476,Supplier 0499,3,Up to date,Up to ₹1 lakh,8,4,0,Active
+477,Supplier 0930,1,Up to date,Up to ₹1 lakh,1,4,0,Active
+478,Supplier 0333,10,Up to date,Up to ₹1 lakh,2,4,0,Active
+479,Supplier 0303,6,"Under 2 years, none yet",₹1 to 10 lakh,1,4,0,Active
+480,Supplier 0111,1,Never filed,Up to ₹1 lakh,2,4,1,Closed
+481,Supplier 0957,4,Never filed,Up to ₹1 lakh,3,4,0,Active
+482,Supplier 0139,1,Up to date,Up to ₹1 lakh,1,4,0,Active
+483,Supplier 0449,10,Up to date,Up to ₹1 lakh,28,3,0,Active
+484,Supplier 0752,4,Up to date,Up to ₹1 lakh,12,3,0,Active
+485,Supplier 0462,8,Up to date,Up to ₹1 lakh,19,3,1,Closed
+486,Supplier 0648,1,Up to date,₹1 to 10 lakh,1,3,0,Active
+487,Supplier 0537,5,Never filed,₹1 to 10 lakh,2,3,1,Closed
+488,Supplier 0431,10,Up to date,₹1 to 10 lakh,0,3,0,Active
+489,Supplier 0132,8,Never filed,Up to ₹1 lakh,31,3,0,Active
+490,Supplier 0787,11,Up to date,₹1 to 10 lakh,1,3,0,Active
+491,Supplier 0458,1,Up to date,₹1 to 10 lakh,7,3,0,Active
+492,Supplier 0362,8,Up to date,Up to ₹1 lakh,27,3,1,Closed
+493,Supplier 0183,6,Up to date,₹1 to 10 lakh,5,3,0,Active
+494,Supplier 0169,9,Up to date,₹1 to 10 lakh,2,3,0,Active
+495,Supplier 0235,2,Up to date,Up to ₹1 lakh,10,3,0,Active
+496,Supplier 0633,3,Up to date,₹1 to 10 lakh,7,3,0,Active
+497,Supplier 0774,3,Up to date,₹1 to 10 lakh,9,3,0,Active
+498,Supplier 0751,5,Up to date,Up to ₹1 lakh,14,3,0,Active
+499,Supplier 0659,5,Up to date,₹1 to 10 lakh,2,3,0,Active
+500,Supplier 0401,17,Up to date,₹1 to 10 lakh,1,3,0,Active
+501,Supplier 0597,10,Up to date,₹1 to 10 lakh,1,3,0,Active
+502,Supplier 0157,1,Up to date,₹1 to 10 lakh,6,3,0,Active
+503,Supplier 0361,1,Up to date,Up to ₹1 lakh,16,3,0,Active
+504,Supplier 0935,3,Three or more years behind,₹1 to 10 lakh,8,3,0,Active
+505,Supplier 0730,18,Up to date,₹1 to 10 lakh,8,3,0,Active
+506,Supplier 0603,3,One year behind,₹10 lakh to 1 crore,39,3,0,Active
+507,Supplier 0625,2,Up to date,₹1 to 10 lakh,4,3,0,Active
+508,Supplier 0428,1,Up to date,₹1 to 10 lakh,1,3,0,Active
+509,Supplier 0266,8,Up to date,Up to ₹1 lakh,11,3,0,Active
+510,Supplier 0470,1,Up to date,Up to ₹1 lakh,31,3,0,Active
+511,Supplier 0805,11,Up to date,₹1 to 10 lakh,8,3,0,Active
+512,Supplier 0931,4,Never filed,Up to ₹1 lakh,12,3,0,Active
+513,Supplier 0040,4,Up to date,₹1 to 10 lakh,5,3,0,Active
+514,Supplier 0049,2,Up to date,Up to ₹1 lakh,12,3,1,Closed
+515,Supplier 0737,5,One year behind,₹10 lakh to 1 crore,21,3,0,Active
+516,Supplier 0830,3,Up to date,Up to ₹1 lakh,13,3,0,Active
+517,Supplier 0696,1,Up to date,Up to ₹1 lakh,11,3,0,Active
+518,Supplier 0281,8,Up to date,Up to ₹1 lakh,24,3,0,Active
+519,Supplier 0108,10,Up to date,₹1 to 10 lakh,8,3,0,Other
+520,Supplier 0788,2,Up to date,Up to ₹1 lakh,12,3,0,Active
+521,Supplier 0755,1,Up to date,Up to ₹1 lakh,11,3,0,Active
+522,Supplier 0400,9,Up to date,₹1 to 10 lakh,3,3,0,Active
+523,Supplier 0519,23,Never filed,₹1 to 10 lakh,4,3,0,Active
+524,Supplier 0715,1,Up to date,Up to ₹1 lakh,22,3,0,Active
+525,Supplier 0468,3,Up to date,Up to ₹1 lakh,12,3,0,Active
+526,Supplier 0640,1,Up to date,Up to ₹1 lakh,13,3,0,Other
+527,Supplier 0161,13,Never filed,₹1 to 10 lakh,3,3,0,Active
+528,Supplier 0542,2,Up to date,Up to ₹1 lakh,14,3,0,Active
+529,Supplier 0605,4,Up to date,₹1 to 10 lakh,4,3,0,Active
+530,Supplier 0208,4,Up to date,₹1 to 10 lakh,3,3,0,Active
+531,Supplier 0766,11,Up to date,Up to ₹1 lakh,10,3,0,Active
+532,Supplier 0786,3,Up to date,₹1 to 10 lakh,8,3,0,Active
+533,Supplier 0194,7,Up to date,₹1 to 10 lakh,1,3,0,Active
+534,Supplier 0204,2,Up to date,₹1 to 10 lakh,8,3,0,Active
+535,Supplier 0389,11,Two years behind,Above ₹1 crore,11,3,0,Active
+536,Supplier 0304,4,Up to date,₹1 to 10 lakh,1,3,0,Active
+537,Supplier 0109,3,One year behind,₹10 lakh to 1 crore,10,3,0,Active
+538,Supplier 0893,1,Up to date,Up to ₹1 lakh,19,3,0,Active
+539,Supplier 0729,24,One year behind,₹10 lakh to 1 crore,21,3,0,Active
+540,Supplier 0991,2,Up to date,₹1 to 10 lakh,4,3,0,Active
+541,Supplier 0522,1,Up to date,Up to ₹1 lakh,19,3,0,Active
+542,Supplier 0978,6,Up to date,₹1 to 10 lakh,1,3,1,Closed
+543,Supplier 0944,1,Up to date,Up to ₹1 lakh,24,3,0,Active
+544,Supplier 0230,2,"Under 2 years, none yet",₹10 lakh to 1 crore,0,3,1,Closed
+545,Supplier 0320,2,Up to date,₹1 to 10 lakh,1,3,1,Closed
+546,Supplier 0579,5,Up to date,Up to ₹1 lakh,10,3,0,Active
+547,Supplier 0212,5,Up to date,₹1 to 10 lakh,1,3,0,Active
+548,Supplier 0907,1,Up to date,Up to ₹1 lakh,19,3,0,Active
+549,Supplier 0567,5,Up to date,₹1 to 10 lakh,2,3,0,Active
+550,Supplier 0555,3,Up to date,Up to ₹1 lakh,14,3,0,Active
+551,Supplier 0476,16,Never filed,₹1 to 10 lakh,4,3,0,Active
+552,Supplier 0829,5,Up to date,₹1 to 10 lakh,3,3,0,Active
+553,Supplier 0166,15,One year behind,₹10 lakh to 1 crore,43,3,0,Active
+554,Supplier 0306,2,Up to date,₹1 to 10 lakh,7,3,0,Active
+555,Supplier 0452,7,One year behind,Above ₹1 crore,5,3,0,Active
+556,Supplier 0620,5,Never filed,Up to ₹1 lakh,11,3,0,Active
+557,Supplier 0080,2,Up to date,₹1 to 10 lakh,9,3,0,Active
+558,Supplier 0680,1,Up to date,Up to ₹1 lakh,25,3,0,Active
+559,Supplier 0650,7,Never filed,Up to ₹1 lakh,36,3,0,Active
+560,Supplier 0997,2,Up to date,₹1 to 10 lakh,2,3,0,Active
+561,Supplier 0574,13,"Under 2 years, none yet",₹10 lakh to 1 crore,0,3,0,Active
+562,Supplier 0073,1,Up to date,Up to ₹1 lakh,13,3,0,Other
+563,Supplier 0876,1,Up to date,₹1 to 10 lakh,9,3,0,Active
+564,Supplier 0495,2,Up to date,Up to ₹1 lakh,10,3,0,Active
+565,Supplier 0259,1,Up to date,₹1 to 10 lakh,8,3,0,Active
+566,Supplier 0595,12,Up to date,₹1 to 10 lakh,7,3,0,Active
+567,Supplier 0740,13,Never filed,₹1 to 10 lakh,3,3,0,Active
+568,Supplier 0723,3,Three or more years behind,₹1 to 10 lakh,9,3,0,Active
+569,Supplier 0134,2,Up to date,Up to ₹1 lakh,16,3,0,Active
+570,Supplier 0532,7,"Under 2 years, none yet",₹10 lakh to 1 crore,0,3,0,Active
+571,Supplier 0345,2,Up to date,Up to ₹1 lakh,12,3,0,Active
+572,Supplier 0588,3,Up to date,₹1 to 10 lakh,7,3,0,Active
+573,Supplier 0120,8,Up to date,₹1 to 10 lakh,4,3,0,Active
+574,Supplier 0225,8,Three or more years behind,Up to ₹1 lakh,25,3,0,Other
+575,Supplier 0151,10,Up to date,₹1 to 10 lakh,9,3,0,Active
+576,Supplier 0285,2,Up to date,Up to ₹1 lakh,31,3,0,Active
+577,Supplier 0540,9,"Under 2 years, none yet",₹10 lakh to 1 crore,0,3,0,Active
+578,Supplier 0217,4,Never filed,₹1 to 10 lakh,5,3,0,Active
+579,Supplier 0446,2,Three or more years behind,Up to ₹1 lakh,24,3,0,Active
+580,Supplier 0651,6,Up to date,₹1 to 10 lakh,2,3,0,Active
+581,Supplier 0769,1,Up to date,₹1 to 10 lakh,4,3,0,Active
+582,Supplier 0863,3,Up to date,₹1 to 10 lakh,9,3,1,Closed
+583,Supplier 0282,2,Up to date,Up to ₹1 lakh,24,3,0,Active
+584,Supplier 0327,19,Up to date,₹1 to 10 lakh,7,3,0,Active
+585,Supplier 0727,5,Never filed,Up to ₹1 lakh,51,3,0,Active
+586,Supplier 0014,1,Three or more years behind,Up to ₹1 lakh,11,3,0,Active
+587,Supplier 0148,1,Three or more years behind,Up to ₹1 lakh,12,3,0,Active
+588,Supplier 0514,4,Up to date,₹1 to 10 lakh,3,3,0,Active
+589,Supplier 0028,4,Up to date,₹1 to 10 lakh,8,3,0,Active
+590,Supplier 0904,8,Up to date,Up to ₹1 lakh,45,3,0,Active
+591,Supplier 0415,25,Up to date,₹1 to 10 lakh,1,3,0,Active
+592,Supplier 0987,13,Up to date,₹1 to 10 lakh,2,3,0,Active
+593,Supplier 0688,1,Up to date,Up to ₹1 lakh,11,3,1,Closed
+594,Supplier 0728,1,Up to date,₹1 to 10 lakh,1,3,0,Active
+595,Supplier 0423,13,Up to date,₹1 to 10 lakh,2,3,0,Active
+596,Supplier 0602,8,Up to date,₹1 to 10 lakh,1,3,0,Active
+597,Supplier 0539,2,Never filed,Up to ₹1 lakh,31,3,0,Active
+598,Supplier 0275,11,Up to date,Up to ₹1 lakh,12,3,0,Active
+599,Supplier 0430,8,"Under 2 years, none yet",₹10 lakh to 1 crore,0,3,0,Other
+600,Supplier 0172,11,One year behind,₹10 lakh to 1 crore,14,3,1,Closed
+601,Supplier 0336,12,Up to date,Up to ₹1 lakh,23,3,0,Active
+602,Supplier 0638,2,Up to date,₹1 to 10 lakh,8,3,0,Active
+603,Supplier 0473,20,Up to date,Up to ₹1 lakh,15,3,0,Active
+604,Supplier 0781,8,Up to date,Up to ₹1 lakh,14,3,0,Active
+605,Supplier 0717,2,Up to date,Up to ₹1 lakh,14,3,0,Active
+606,Supplier 0612,1,Up to date,Up to ₹1 lakh,11,3,0,Active
+607,Supplier 0432,14,Up to date,₹1 to 10 lakh,5,3,0,Active
+608,Supplier 0163,1,Never filed,Up to ₹1 lakh,27,3,0,Active
+609,Supplier 0089,18,Up to date,₹1 to 10 lakh,1,3,0,Active
+610,Supplier 0711,6,Up to date,₹1 to 10 lakh,4,3,0,Active
+611,Supplier 0131,5,Up to date,Up to ₹1 lakh,31,3,0,Active
+612,Supplier 0335,3,Up to date,Up to ₹1 lakh,41,3,0,Active
+613,Supplier 0133,4,Up to date,₹1 to 10 lakh,3,3,1,Closed
+614,Supplier 0732,10,Never filed,₹1 to 10 lakh,2,3,1,Closed
+615,Supplier 0394,2,Up to date,Up to ₹1 lakh,24,3,0,Active
+616,Supplier 0008,3,Up to date,₹1 to 10 lakh,9,3,0,Active
+617,Supplier 0529,16,Up to date,₹1 to 10 lakh,8,3,1,Closed
+618,Supplier 0385,1,Up to date,Up to ₹1 lakh,10,3,0,Active
+619,Supplier 0238,13,Up to date,Up to ₹1 lakh,15,3,0,Active
+620,Supplier 0054,5,Up to date,₹1 to 10 lakh,2,3,0,Active
+621,Supplier 0820,1,Up to date,Up to ₹1 lakh,12,3,1,Closed
+622,Supplier 0682,1,Up to date,Up to ₹1 lakh,13,3,0,Active
+623,Supplier 0901,17,Up to date,₹1 to 10 lakh,1,3,0,Active
+624,Supplier 0815,1,Up to date,Up to ₹1 lakh,18,3,0,Active
+625,Supplier 0621,6,Up to date,₹1 to 10 lakh,2,3,0,Active
+626,Supplier 0427,8,Up to date,Up to ₹1 lakh,13,3,0,Active
+627,Supplier 0215,13,Never filed,₹1 to 10 lakh,2,3,1,Closed
+628,Supplier 0372,9,Up to date,Up to ₹1 lakh,11,3,0,Active
+629,Supplier 0181,3,Up to date,₹1 to 10 lakh,8,3,0,Active
+630,Supplier 0487,7,Never filed,Up to ₹1 lakh,35,3,0,Active
+631,Supplier 0053,2,Up to date,₹1 to 10 lakh,7,3,0,Active
+632,Supplier 0038,1,Two years behind,Above ₹1 crore,48,3,0,Active
+633,Supplier 0207,8,Up to date,Up to ₹1 lakh,12,3,0,Active
+634,Supplier 0970,5,One year behind,Above ₹1 crore,9,3,0,Active
+635,Supplier 0576,11,"Under 2 years, none yet",₹10 lakh to 1 crore,0,3,0,Active
+636,Supplier 0642,4,One year behind,₹10 lakh to 1 crore,27,3,0,Active
+637,Supplier 0332,5,Never filed,₹1 to 10 lakh,3,3,0,Active
+638,Supplier 0280,6,"Under 2 years, none yet",₹10 lakh to 1 crore,1,3,0,Active
+639,Supplier 0453,8,Up to date,₹1 to 10 lakh,7,3,0,Active
+640,Supplier 0239,3,Up to date,₹1 to 10 lakh,8,3,0,Active
+641,Supplier 0440,1,Up to date,₹1 to 10 lakh,4,3,1,Closed
+642,Supplier 0668,4,Up to date,₹1 to 10 lakh,4,3,0,Active
+643,Supplier 0015,5,Up to date,₹1 to 10 lakh,1,3,0,Active
+644,Supplier 0664,8,Up to date,₹1 to 10 lakh,3,3,0,Active
+645,Supplier 0661,8,Up to date,Up to ₹1 lakh,11,3,0,Other
+646,Supplier 0959,4,"Under 2 years, none yet",₹10 lakh to 1 crore,0,3,0,Active
+647,Supplier 0411,5,Up to date,₹1 to 10 lakh,2,3,0,Active
+648,Supplier 0817,3,Up to date,Up to ₹1 lakh,30,3,0,Active
+649,Supplier 0414,4,Up to date,₹1 to 10 lakh,9,3,0,Active
+650,Supplier 0575,1,Up to date,Up to ₹1 lakh,31,3,0,Active
+651,Supplier 0390,8,Up to date,₹1 to 10 lakh,1,3,0,Active
+652,Supplier 0530,2,Up to date,Up to ₹1 lakh,12,3,0,Active
+653,Supplier 0548,4,Up to date,₹1 to 10 lakh,6,3,0,Active
+654,Supplier 0387,2,Up to date,Up to ₹1 lakh,15,3,0,Active
+655,Supplier 0284,6,Up to date,Up to ₹1 lakh,13,3,0,Active
+656,Supplier 0594,1,Up to date,Up to ₹1 lakh,21,3,0,Active
+657,Supplier 0577,5,Up to date,₹1 to 10 lakh,3,3,0,Active
+658,Supplier 0819,7,Up to date,Up to ₹1 lakh,16,3,0,Active
+659,Supplier 0563,3,Up to date,₹1 to 10 lakh,2,3,0,Active
+660,Supplier 0360,2,Up to date,Up to ₹1 lakh,22,3,0,Active
+661,Supplier 0500,1,Never filed,Up to ₹1 lakh,32,3,0,Active
+662,Supplier 0272,1,Up to date,Up to ₹1 lakh,14,3,0,Active
+663,Supplier 0369,7,Never filed,Up to ₹1 lakh,25,3,0,Active
+664,Supplier 0849,2,Up to date,Up to ₹1 lakh,13,3,0,Other
+665,Supplier 0202,3,Up to date,₹1 to 10 lakh,6,3,0,Active
+666,Supplier 0858,4,Up to date,₹1 to 10 lakh,1,3,0,Active
+667,Supplier 0943,4,Up to date,₹1 to 10 lakh,5,3,0,Active
+668,Supplier 0677,3,Up to date,₹1 to 10 lakh,6,3,0,Active
+669,Supplier 0164,3,Up to date,₹1 to 10 lakh,9,3,0,Active
+670,Supplier 0948,3,Up to date,₹1 to 10 lakh,22,2,1,Closed
+671,Supplier 0956,1,Up to date,₹1 to 10 lakh,30,2,0,Active
+672,Supplier 0885,2,Up to date,₹1 to 10 lakh,15,2,0,Active
+673,Supplier 0250,8,Up to date,₹1 to 10 lakh,31,2,0,Active
+674,Supplier 0274,6,Up to date,₹1 to 10 lakh,25,2,0,Active
+675,Supplier 0074,6,Never filed,₹1 to 10 lakh,14,2,0,Active
+676,Supplier 0644,6,Never filed,₹1 to 10 lakh,23,2,0,Active
+677,Supplier 0359,1,Up to date,₹1 to 10 lakh,12,2,0,Active
+678,Supplier 0868,15,"Under 2 years, none yet",Above ₹1 crore,0,2,0,Active
+679,Supplier 0510,1,Up to date,₹1 to 10 lakh,26,2,0,Active
+680,Supplier 0198,3,Up to date,₹1 to 10 lakh,57,2,0,Active
+681,Supplier 0768,2,Three or more years behind,₹1 to 10 lakh,10,2,0,Active
+682,Supplier 0873,2,Up to date,₹1 to 10 lakh,12,2,0,Active
+683,Supplier 0517,16,Up to date,₹10 lakh to 1 crore,6,2,0,Active
+684,Supplier 0450,13,Three or more years behind,₹1 to 10 lakh,12,2,0,Active
+685,Supplier 0654,13,Up to date,₹1 to 10 lakh,11,2,0,Active
+686,Supplier 0407,12,Up to date,₹10 lakh to 1 crore,2,2,0,Active
+687,Supplier 0527,1,Up to date,₹10 lakh to 1 crore,5,2,0,Active
+688,Supplier 0691,8,Up to date,₹1 to 10 lakh,22,2,0,Active
+689,Supplier 0513,1,Up to date,₹10 lakh to 1 crore,1,2,0,Active
+690,Supplier 0615,1,Up to date,₹1 to 10 lakh,10,2,0,Active
+691,Supplier 0129,3,Up to date,₹1 to 10 lakh,22,2,0,Active
+692,Supplier 0300,1,Up to date,₹1 to 10 lakh,21,2,0,Active
+693,Supplier 0685,7,Up to date,₹1 to 10 lakh,10,2,0,Active
+694,Supplier 0022,3,Up to date,₹1 to 10 lakh,22,2,0,Active
+695,Supplier 0186,3,Up to date,₹1 to 10 lakh,15,2,0,Active
+696,Supplier 0459,1,Up to date,₹1 to 10 lakh,24,2,0,Active
+697,Supplier 0757,16,Up to date,₹1 to 10 lakh,13,2,1,Closed
+698,Supplier 0847,3,Up to date,₹10 lakh to 1 crore,3,2,0,Active
+699,Supplier 0856,6,Up to date,₹1 to 10 lakh,18,2,0,Active
+700,Supplier 0137,2,Up to date,₹1 to 10 lakh,23,2,1,Closed
+701,Supplier 0167,2,Up to date,₹1 to 10 lakh,22,2,0,Other
+702,Supplier 0801,1,Up to date,₹10 lakh to 1 crore,9,2,0,Active
+703,Supplier 0079,2,Up to date,₹1 to 10 lakh,11,2,0,Active
+704,Supplier 0026,14,Up to date,₹10 lakh to 1 crore,4,2,0,Active
+705,Supplier 0877,3,Up to date,₹10 lakh to 1 crore,8,2,0,Active
+706,Supplier 0082,5,Up to date,₹10 lakh to 1 crore,1,2,0,Active
+707,Supplier 0655,7,Up to date,₹10 lakh to 1 crore,9,2,0,Active
+708,Supplier 0743,1,Up to date,₹1 to 10 lakh,64,2,0,Active
+709,Supplier 0614,3,Up to date,₹10 lakh to 1 crore,7,2,0,Active
+710,Supplier 0825,3,Up to date,₹1 to 10 lakh,15,2,0,Active
+711,Supplier 0448,20,Up to date,₹10 lakh to 1 crore,4,2,1,Closed
+712,Supplier 0622,3,Up to date,₹1 to 10 lakh,27,2,0,Active
+713,Supplier 0792,7,Three or more years behind,₹1 to 10 lakh,22,2,0,Active
+714,Supplier 0248,10,Three or more years behind,₹10 lakh to 1 crore,7,2,0,Active
+715,Supplier 0561,1,Up to date,₹10 lakh to 1 crore,4,2,0,Active
+716,Supplier 0653,11,Up to date,₹10 lakh to 1 crore,4,2,0,Active
+717,Supplier 0511,3,Up to date,₹1 to 10 lakh,13,2,0,Active
+718,Supplier 0742,5,Up to date,₹1 to 10 lakh,19,2,0,Active
+719,Supplier 0939,4,Up to date,₹1 to 10 lakh,25,2,0,Active
+720,Supplier 0520,11,Up to date,₹10 lakh to 1 crore,1,2,0,Active
+721,Supplier 0045,1,Up to date,₹1 to 10 lakh,19,2,0,Active
+722,Supplier 0126,2,Up to date,₹1 to 10 lakh,13,2,0,Active
+723,Supplier 0214,6,Up to date,₹1 to 10 lakh,26,2,1,Closed
+724,Supplier 0919,6,Up to date,₹10 lakh to 1 crore,3,2,0,Active
+725,Supplier 0363,3,Up to date,₹10 lakh to 1 crore,7,2,0,Other
+726,Supplier 0826,2,Up to date,₹1 to 10 lakh,13,2,0,Active
+727,Supplier 0196,9,Up to date,₹1 to 10 lakh,11,2,0,Active
+728,Supplier 0379,1,One year behind,Above ₹1 crore,12,2,0,Active
+729,Supplier 0891,4,Three or more years behind,₹1 to 10 lakh,12,2,0,Active
+730,Supplier 0055,1,Up to date,₹1 to 10 lakh,20,2,0,Active
+731,Supplier 0637,9,Up to date,₹1 to 10 lakh,22,2,0,Active
+732,Supplier 0986,1,Up to date,₹1 to 10 lakh,15,2,0,Active
+733,Supplier 0871,1,Up to date,₹1 to 10 lakh,63,2,0,Active
+734,Supplier 0236,2,Up to date,₹1 to 10 lakh,24,2,0,Active
+735,Supplier 0551,6,Up to date,₹1 to 10 lakh,13,2,0,Active
+736,Supplier 0609,10,Up to date,₹10 lakh to 1 crore,3,2,0,Active
+737,Supplier 0302,8,Up to date,₹1 to 10 lakh,12,2,0,Active
+738,Supplier 0061,6,Up to date,₹10 lakh to 1 crore,2,2,0,Active
+739,Supplier 0636,5,Up to date,₹1 to 10 lakh,11,2,0,Active
+740,Supplier 0712,5,Never filed,₹10 lakh to 1 crore,7,2,0,Active
+741,Supplier 0842,3,Up to date,₹10 lakh to 1 crore,9,2,0,Active
+742,Supplier 0005,5,Up to date,₹1 to 10 lakh,21,2,0,Active
+743,Supplier 0821,3,Up to date,₹10 lakh to 1 crore,8,2,0,Active
+744,Supplier 0211,5,Up to date,₹10 lakh to 1 crore,8,2,0,Active
+745,Supplier 0182,2,Up to date,₹1 to 10 lakh,24,2,1,Closed
+746,Supplier 0426,6,Up to date,₹1 to 10 lakh,23,2,0,Active
+747,Supplier 0371,8,Up to date,₹1 to 10 lakh,21,2,0,Active
+748,Supplier 0478,4,Up to date,₹1 to 10 lakh,25,2,0,Active
+749,Supplier 0069,1,Up to date,₹10 lakh to 1 crore,3,2,0,Active
+750,Supplier 0624,25,Never filed,₹1 to 10 lakh,29,2,0,Active
+751,Supplier 0589,6,Up to date,₹1 to 10 lakh,10,2,0,Active
+752,Supplier 0048,3,Up to date,₹10 lakh to 1 crore,6,2,0,Active
+753,Supplier 1000,3,Up to date,₹1 to 10 lakh,46,2,0,Active
+754,Supplier 0690,1,Up to date,₹1 to 10 lakh,77,2,0,Active
+755,Supplier 0866,2,Up to date,₹1 to 10 lakh,13,2,0,Active
+756,Supplier 0287,1,Up to date,₹1 to 10 lakh,35,2,0,Active
+757,Supplier 0404,3,Up to date,₹10 lakh to 1 crore,3,2,0,Active
+758,Supplier 0841,2,Up to date,₹1 to 10 lakh,14,2,0,Active
+759,Supplier 0270,3,Up to date,₹10 lakh to 1 crore,2,2,0,Active
+760,Supplier 0925,8,Up to date,₹10 lakh to 1 crore,7,2,0,Active
+761,Supplier 0227,3,Up to date,₹1 to 10 lakh,28,2,0,Active
+762,Supplier 0292,2,Up to date,₹10 lakh to 1 crore,4,2,0,Active
+763,Supplier 0687,1,Up to date,₹1 to 10 lakh,24,2,0,Other
+764,Supplier 0962,5,One year behind,Above ₹1 crore,25,2,0,Active
+765,Supplier 0800,11,Up to date,₹1 to 10 lakh,29,2,0,Active
+766,Supplier 0294,2,Up to date,₹1 to 10 lakh,12,2,0,Active
+767,Supplier 0388,3,Up to date,₹1 to 10 lakh,30,2,0,Active
+768,Supplier 0305,1,Up to date,₹10 lakh to 1 crore,6,2,0,Active
+769,Supplier 0892,19,Up to date,₹1 to 10 lakh,22,2,0,Active
+770,Supplier 0941,2,"Under 2 years, none yet",Above ₹1 crore,1,2,0,Active
+771,Supplier 0641,2,Up to date,₹1 to 10 lakh,30,2,0,Active
+772,Supplier 0706,8,Up to date,₹1 to 10 lakh,14,2,0,Active
+773,Supplier 0060,3,Up to date,₹1 to 10 lakh,35,2,0,Active
+774,Supplier 0393,10,"Under 2 years, none yet",Above ₹1 crore,0,2,0,Active
+775,Supplier 0793,1,Up to date,₹1 to 10 lakh,18,2,0,Other
+776,Supplier 0580,2,Up to date,₹1 to 10 lakh,27,2,1,Closed
+777,Supplier 0106,6,Up to date,₹1 to 10 lakh,33,2,0,Active
+778,Supplier 0222,3,Up to date,₹10 lakh to 1 crore,9,2,0,Active
+779,Supplier 0406,6,One year behind,Above ₹1 crore,20,2,0,Active
+780,Supplier 0881,14,Up to date,₹1 to 10 lakh,14,2,0,Active
+781,Supplier 0736,10,Up to date,₹10 lakh to 1 crore,7,2,0,Active
+782,Supplier 0966,1,Up to date,₹1 to 10 lakh,29,2,0,Active
+783,Supplier 0114,9,Up to date,₹10 lakh to 1 crore,6,2,0,Active
+784,Supplier 0003,1,Up to date,₹1 to 10 lakh,12,2,0,Active
+785,Supplier 0405,2,Up to date,₹1 to 10 lakh,13,2,0,Active
+786,Supplier 0153,4,Up to date,₹1 to 10 lakh,37,2,0,Active
+787,Supplier 0461,8,Up to date,₹10 lakh to 1 crore,7,2,0,Active
+788,Supplier 0124,15,Up to date,₹10 lakh to 1 crore,4,2,0,Active
+789,Supplier 0543,2,Up to date,₹1 to 10 lakh,30,2,0,Other
+790,Supplier 0408,9,Up to date,₹10 lakh to 1 crore,2,2,0,Active
+791,Supplier 0472,8,Up to date,₹1 to 10 lakh,12,2,0,Active
+792,Supplier 0460,9,Up to date,₹1 to 10 lakh,19,2,0,Active
+793,Supplier 0328,1,Up to date,₹1 to 10 lakh,38,2,0,Active
+794,Supplier 0569,5,One year behind,Above ₹1 crore,40,2,0,Active
+795,Supplier 0582,1,Up to date,₹1 to 10 lakh,16,2,0,Active
+796,Supplier 0228,3,Up to date,₹10 lakh to 1 crore,8,2,0,Active
+797,Supplier 0070,8,Up to date,₹10 lakh to 1 crore,8,2,0,Active
+798,Supplier 0591,2,One year behind,Above ₹1 crore,39,2,0,Active
+799,Supplier 0686,3,Up to date,₹1 to 10 lakh,24,2,0,Active
+800,Supplier 0097,12,Up to date,₹10 lakh to 1 crore,6,2,0,Active
+801,Supplier 0424,18,Up to date,₹10 lakh to 1 crore,9,2,0,Active
+802,Supplier 0806,10,Up to date,₹1 to 10 lakh,19,2,0,Active
+803,Supplier 0278,7,Never filed,₹1 to 10 lakh,37,2,0,Active
+804,Supplier 0838,10,Up to date,₹1 to 10 lakh,12,2,0,Active
+805,Supplier 0915,8,Up to date,₹1 to 10 lakh,32,2,0,Other
+806,Supplier 0559,11,Up to date,₹10 lakh to 1 crore,1,2,0,Active
+807,Supplier 0485,1,Up to date,₹1 to 10 lakh,15,2,0,Other
+808,Supplier 0058,3,Up to date,₹1 to 10 lakh,15,2,1,Closed
+809,Supplier 0260,5,One year behind,Above ₹1 crore,34,2,0,Active
+810,Supplier 0649,20,Up to date,₹1 to 10 lakh,14,2,0,Active
+811,Supplier 0763,1,Up to date,₹1 to 10 lakh,12,2,0,Active
+812,Supplier 0469,1,Up to date,₹10 lakh to 1 crore,10,1,0,Active
+813,Supplier 0174,3,Up to date,₹10 lakh to 1 crore,21,1,0,Active
+814,Supplier 0033,15,Up to date,₹10 lakh to 1 crore,13,1,0,Active
+815,Supplier 0170,8,Up to date,₹10 lakh to 1 crore,16,1,0,Active
+816,Supplier 0234,23,Up to date,₹10 lakh to 1 crore,27,1,0,Active
+817,Supplier 0828,2,Up to date,₹10 lakh to 1 crore,25,1,0,Active
+818,Supplier 0084,7,Up to date,₹10 lakh to 1 crore,25,1,0,Other
+819,Supplier 0525,1,Up to date,₹10 lakh to 1 crore,16,1,0,Active
+820,Supplier 0923,9,Up to date,₹10 lakh to 1 crore,10,1,0,Active
+821,Supplier 0338,3,Up to date,₹10 lakh to 1 crore,27,1,0,Active
+822,Supplier 0669,19,Up to date,₹10 lakh to 1 crore,15,1,0,Active
+823,Supplier 0676,2,Up to date,₹10 lakh to 1 crore,10,1,0,Active
+824,Supplier 0253,2,Up to date,₹10 lakh to 1 crore,15,1,0,Active
+825,Supplier 0334,17,Three or more years behind,₹10 lakh to 1 crore,13,1,0,Active
+826,Supplier 0150,8,Up to date,₹10 lakh to 1 crore,10,1,0,Active
+827,Supplier 0340,14,Up to date,₹10 lakh to 1 crore,12,1,0,Active
+828,Supplier 0051,1,Up to date,₹10 lakh to 1 crore,39,1,0,Active
+829,Supplier 0534,4,Up to date,Above ₹1 crore,7,1,0,Active
+830,Supplier 0318,5,Never filed,₹10 lakh to 1 crore,25,1,0,Active
+831,Supplier 0765,2,Up to date,₹10 lakh to 1 crore,15,1,0,Active
+832,Supplier 0835,4,Up to date,₹10 lakh to 1 crore,58,1,0,Active
+833,Supplier 0034,11,Up to date,₹10 lakh to 1 crore,12,1,0,Active
+834,Supplier 0396,6,Up to date,₹10 lakh to 1 crore,25,1,0,Other
+835,Supplier 0665,1,Up to date,₹10 lakh to 1 crore,23,1,0,Active
+836,Supplier 0797,12,Up to date,₹10 lakh to 1 crore,26,1,0,Active
+837,Supplier 0584,1,Up to date,₹10 lakh to 1 crore,27,1,0,Active
+838,Supplier 0224,6,Up to date,Above ₹1 crore,5,1,0,Active
+839,Supplier 0850,1,Up to date,₹10 lakh to 1 crore,24,1,0,Active
+840,Supplier 0142,2,Up to date,Above ₹1 crore,7,1,0,Active
+841,Supplier 0535,9,Up to date,₹10 lakh to 1 crore,26,1,0,Active
+842,Supplier 0112,2,Up to date,Above ₹1 crore,8,1,0,Active
+843,Supplier 0402,1,Up to date,₹10 lakh to 1 crore,24,1,0,Active
+844,Supplier 0156,5,Up to date,Above ₹1 crore,1,1,0,Active
+845,Supplier 0702,6,Up to date,Above ₹1 crore,3,1,0,Active
+846,Supplier 0316,5,Up to date,Above ₹1 crore,4,1,0,Other
+847,Supplier 0464,1,Up to date,₹10 lakh to 1 crore,17,1,0,Active
+848,Supplier 0631,1,Three or more years behind,₹10 lakh to 1 crore,21,1,0,Active
+849,Supplier 0965,7,Up to date,Above ₹1 crore,4,1,0,Active
+850,Supplier 0105,3,Up to date,₹10 lakh to 1 crore,10,1,0,Active
+851,Supplier 0226,1,Up to date,₹10 lakh to 1 crore,21,1,0,Active
+852,Supplier 0351,1,Three or more years behind,₹10 lakh to 1 crore,18,1,0,Active
+853,Supplier 0463,8,Up to date,₹10 lakh to 1 crore,32,1,0,Active
+854,Supplier 0317,5,Up to date,₹10 lakh to 1 crore,11,1,0,Active
+855,Supplier 0523,2,Up to date,₹10 lakh to 1 crore,24,1,0,Other
+856,Supplier 0171,8,Up to date,₹10 lakh to 1 crore,17,1,0,Active
+857,Supplier 0436,2,Up to date,₹10 lakh to 1 crore,22,1,0,Active
+858,Supplier 0263,11,Up to date,₹10 lakh to 1 crore,26,1,0,Active
+859,Supplier 0123,3,Up to date,₹10 lakh to 1 crore,13,1,0,Active
+860,Supplier 0554,3,Up to date,₹10 lakh to 1 crore,15,1,0,Active
+861,Supplier 0596,2,Up to date,₹10 lakh to 1 crore,23,1,0,Active
+862,Supplier 0466,1,Never filed,₹10 lakh to 1 crore,18,1,0,Active
+863,Supplier 0154,8,Up to date,₹10 lakh to 1 crore,26,1,0,Active
+864,Supplier 0256,7,Up to date,Above ₹1 crore,3,1,1,Closed
+865,Supplier 0031,9,Three or more years behind,₹10 lakh to 1 crore,26,1,0,Active
+866,Supplier 0121,8,Up to date,₹10 lakh to 1 crore,27,1,0,Active
+867,Supplier 0443,13,Up to date,₹10 lakh to 1 crore,23,1,0,Active
+868,Supplier 0216,2,Up to date,₹10 lakh to 1 crore,22,1,0,Active
+869,Supplier 0816,5,Three or more years behind,Above ₹1 crore,6,1,0,Active
+870,Supplier 0012,1,Up to date,Above ₹1 crore,8,1,0,Active
+871,Supplier 0075,2,Up to date,Above ₹1 crore,5,1,0,Active
+872,Supplier 0647,7,Up to date,₹10 lakh to 1 crore,19,1,0,Active
+873,Supplier 0343,1,Up to date,₹10 lakh to 1 crore,12,1,1,Closed
+874,Supplier 0556,15,Up to date,₹10 lakh to 1 crore,23,1,0,Active
+875,Supplier 0486,3,Up to date,₹10 lakh to 1 crore,11,1,0,Other
+876,Supplier 0827,5,Up to date,₹10 lakh to 1 crore,14,1,0,Active
+877,Supplier 0635,1,Up to date,₹10 lakh to 1 crore,10,1,0,Active
+878,Supplier 0413,15,Three or more years behind,₹10 lakh to 1 crore,22,1,0,Active
+879,Supplier 0009,3,Up to date,₹10 lakh to 1 crore,30,1,0,Active
+880,Supplier 0392,1,Up to date,₹10 lakh to 1 crore,10,1,1,Closed
+881,Supplier 0025,5,Up to date,Above ₹1 crore,9,1,0,Active
+882,Supplier 0898,2,Up to date,₹10 lakh to 1 crore,15,1,0,Active
+883,Supplier 0397,1,Up to date,Above ₹1 crore,0,1,0,Active
+884,Supplier 0348,2,Up to date,₹10 lakh to 1 crore,11,1,0,Active
+885,Supplier 0189,1,Up to date,₹10 lakh to 1 crore,12,1,0,Active
+886,Supplier 0380,5,Up to date,₹10 lakh to 1 crore,14,1,0,Active
+887,Supplier 0982,19,Up to date,₹10 lakh to 1 crore,45,1,0,Active
+888,Supplier 0807,7,Three or more years behind,₹10 lakh to 1 crore,16,1,0,Active
+889,Supplier 0909,10,Up to date,₹10 lakh to 1 crore,23,1,0,Active
+890,Supplier 0350,4,Up to date,₹10 lakh to 1 crore,24,1,0,Active
+891,Supplier 0592,1,Up to date,₹10 lakh to 1 crore,15,1,0,Active
+892,Supplier 0880,6,Three or more years behind,₹10 lakh to 1 crore,11,1,0,Active
+893,Supplier 0467,12,Up to date,Above ₹1 crore,6,1,0,Active
+894,Supplier 0298,1,Up to date,₹10 lakh to 1 crore,24,1,0,Active
+895,Supplier 0683,8,Up to date,₹10 lakh to 1 crore,20,1,0,Active
+896,Supplier 0980,2,Up to date,₹10 lakh to 1 crore,22,1,0,Active
+897,Supplier 0242,9,Up to date,₹10 lakh to 1 crore,32,1,0,Active
+898,Supplier 0704,11,Up to date,Above ₹1 crore,8,1,0,Active
+899,Supplier 0921,9,Never filed,₹10 lakh to 1 crore,29,1,0,Active
+900,Supplier 0674,3,Up to date,₹10 lakh to 1 crore,11,1,0,Active
+901,Supplier 0860,3,Three or more years behind,₹10 lakh to 1 crore,11,1,0,Active
+902,Supplier 0862,9,Up to date,₹10 lakh to 1 crore,24,1,0,Other
+903,Supplier 0439,1,Up to date,₹10 lakh to 1 crore,16,1,0,Active
+904,Supplier 0377,2,Up to date,₹10 lakh to 1 crore,11,1,0,Active
+905,Supplier 0754,1,Up to date,₹10 lakh to 1 crore,12,1,0,Active
+906,Supplier 0119,7,Up to date,₹10 lakh to 1 crore,40,1,0,Other
+907,Supplier 0762,1,Up to date,₹10 lakh to 1 crore,23,1,0,Active
+908,Supplier 0269,8,Up to date,₹10 lakh to 1 crore,25,1,0,Active
+909,Supplier 0585,2,Up to date,₹10 lakh to 1 crore,13,1,0,Active
+910,Supplier 0246,9,Up to date,₹10 lakh to 1 crore,23,1,0,Active
+911,Supplier 0010,1,Up to date,Above ₹1 crore,2,1,0,Active
+912,Supplier 0103,2,Up to date,Above ₹1 crore,4,1,0,Active
+913,Supplier 0314,4,Up to date,₹10 lakh to 1 crore,31,1,0,Active
+914,Supplier 0384,3,Up to date,₹10 lakh to 1 crore,11,1,0,Other
+915,Supplier 0853,5,Up to date,₹10 lakh to 1 crore,19,1,0,Active
+916,Supplier 0746,1,Up to date,Above ₹1 crore,3,1,0,Active
+917,Supplier 0761,5,Up to date,₹10 lakh to 1 crore,29,1,0,Active
+918,Supplier 0325,7,Up to date,Above ₹1 crore,4,1,0,Active
+919,Supplier 0047,2,Up to date,Above ₹1 crore,3,1,0,Active
+920,Supplier 0118,15,Up to date,₹10 lakh to 1 crore,27,1,0,Active
+921,Supplier 0831,7,Up to date,₹10 lakh to 1 crore,22,1,0,Active
+922,Supplier 0969,3,Up to date,Above ₹1 crore,8,1,0,Active
+923,Supplier 0041,1,Up to date,₹10 lakh to 1 crore,28,1,0,Other
+924,Supplier 0165,19,Up to date,₹10 lakh to 1 crore,24,1,0,Active
+925,Supplier 0780,2,Up to date,₹10 lakh to 1 crore,24,1,1,Closed
+926,Supplier 0889,6,Up to date,₹10 lakh to 1 crore,22,1,0,Active
+927,Supplier 0185,1,Up to date,₹10 lakh to 1 crore,25,1,0,Active
+928,Supplier 0508,2,Up to date,₹10 lakh to 1 crore,12,1,0,Active
+929,Supplier 0252,2,Three or more years behind,₹10 lakh to 1 crore,28,1,0,Active
+930,Supplier 0955,4,Up to date,₹10 lakh to 1 crore,10,1,0,Active
+931,Supplier 0977,1,Up to date,₹10 lakh to 1 crore,19,1,0,Active
+932,Supplier 0541,4,Up to date,Above ₹1 crore,2,1,0,Active
+933,Supplier 0812,3,Up to date,₹10 lakh to 1 crore,25,1,0,Active
+934,Supplier 0223,2,Up to date,₹10 lakh to 1 crore,24,1,0,Active
+935,Supplier 0747,6,Up to date,₹10 lakh to 1 crore,23,1,0,Active
+936,Supplier 0455,1,Up to date,₹10 lakh to 1 crore,25,1,0,Active
+937,Supplier 0758,7,Up to date,Above ₹1 crore,2,1,0,Active
+938,Supplier 0257,3,Up to date,₹10 lakh to 1 crore,13,1,0,Other
+939,Supplier 0491,6,Up to date,Above ₹1 crore,4,1,0,Active
+940,Supplier 0489,1,Up to date,₹10 lakh to 1 crore,69,1,0,Active
+941,Supplier 0021,7,Up to date,₹10 lakh to 1 crore,22,1,0,Active
+942,Supplier 0200,3,Up to date,Above ₹1 crore,13,0,0,Active
+943,Supplier 0175,2,Up to date,Above ₹1 crore,21,0,0,Active
+944,Supplier 0339,1,Up to date,Above ₹1 crore,24,0,0,Active
+945,Supplier 0197,2,Up to date,Above ₹1 crore,25,0,0,Active
+946,Supplier 0716,2,Up to date,Above ₹1 crore,24,0,0,Active
+947,Supplier 0628,2,Up to date,Above ₹1 crore,33,0,0,Active
+948,Supplier 0531,3,Up to date,Above ₹1 crore,24,0,0,Active
+949,Supplier 0301,4,Up to date,Above ₹1 crore,20,0,0,Active
+950,Supplier 0262,2,Up to date,Above ₹1 crore,27,0,0,Other
+951,Supplier 0370,3,Up to date,Above ₹1 crore,38,0,0,Active
+952,Supplier 0295,5,Up to date,Above ₹1 crore,10,0,0,Active
+953,Supplier 0985,14,Up to date,Above ₹1 crore,25,0,0,Active
+954,Supplier 0767,20,Up to date,Above ₹1 crore,20,0,0,Active
+955,Supplier 0779,2,Up to date,Above ₹1 crore,26,0,0,Active
+956,Supplier 0471,6,Up to date,Above ₹1 crore,14,0,0,Active
+957,Supplier 0756,1,Up to date,Above ₹1 crore,14,0,0,Active
+958,Supplier 0975,2,Up to date,Above ₹1 crore,24,0,0,Active
+959,Supplier 0286,5,Up to date,Above ₹1 crore,19,0,0,Active
+960,Supplier 0701,6,Up to date,Above ₹1 crore,17,0,0,Active
+961,Supplier 0152,10,Up to date,Above ₹1 crore,10,0,0,Active
+962,Supplier 0526,19,Up to date,Above ₹1 crore,19,0,0,Active
+963,Supplier 0062,2,Up to date,Above ₹1 crore,12,0,0,Active
+964,Supplier 0521,14,Up to date,Above ₹1 crore,37,0,0,Active
+965,Supplier 0886,15,Up to date,Above ₹1 crore,22,0,0,Active
+966,Supplier 0911,1,Up to date,Above ₹1 crore,21,0,0,Active
+967,Supplier 0088,1,Up to date,Above ₹1 crore,10,0,0,Active
+968,Supplier 0290,2,Up to date,Above ₹1 crore,15,0,0,Active
+969,Supplier 0672,1,Up to date,Above ₹1 crore,40,0,0,Active
+970,Supplier 0719,7,Up to date,Above ₹1 crore,31,0,0,Active
+971,Supplier 0435,2,Up to date,Above ₹1 crore,23,0,0,Active
+972,Supplier 0976,1,Three or more years behind,Above ₹1 crore,33,0,0,Active
+973,Supplier 0784,1,Never filed,Above ₹1 crore,19,0,0,Active
+974,Supplier 0824,19,Up to date,Above ₹1 crore,25,0,0,Active
+975,Supplier 0867,4,Up to date,Above ₹1 crore,88,0,0,Active
+976,Supplier 0445,1,Up to date,Above ₹1 crore,27,0,0,Active
+977,Supplier 0908,16,Up to date,Above ₹1 crore,24,0,0,Active
+978,Supplier 0477,3,Up to date,Above ₹1 crore,16,0,0,Active
+979,Supplier 0864,1,Up to date,Above ₹1 crore,11,0,0,Active
+980,Supplier 0671,6,Up to date,Above ₹1 crore,15,0,0,Active
+981,Supplier 0984,2,Up to date,Above ₹1 crore,19,0,0,Active
+982,Supplier 0056,5,Three or more years behind,Above ₹1 crore,15,0,0,Active
+983,Supplier 0678,2,Up to date,Above ₹1 crore,25,0,0,Insolvent
+984,Supplier 0032,23,Never filed,Above ₹1 crore,36,0,0,Active
+985,Supplier 0707,9,Up to date,Above ₹1 crore,19,0,0,Active
+986,Supplier 0882,3,Up to date,Above ₹1 crore,14,0,0,Other
+987,Supplier 0367,3,Up to date,Above ₹1 crore,25,0,0,Active
+988,Supplier 0971,1,Up to date,Above ₹1 crore,13,0,0,Active
+989,Supplier 0922,7,Up to date,Above ₹1 crore,17,0,0,Other
+990,Supplier 0474,4,Up to date,Above ₹1 crore,31,0,0,Active
+991,Supplier 0279,5,Up to date,Above ₹1 crore,20,0,0,Active
+992,Supplier 0037,3,Up to date,Above ₹1 crore,35,0,0,Active
+993,Supplier 0900,1,Up to date,Above ₹1 crore,10,0,0,Active
+994,Supplier 0029,19,Up to date,Above ₹1 crore,19,0,0,Active
+995,Supplier 0623,2,Up to date,Above ₹1 crore,25,0,0,Active
+996,Supplier 0293,1,Up to date,Above ₹1 crore,19,0,0,Other
+997,Supplier 0176,2,Up to date,Above ₹1 crore,10,0,0,Active
+998,Supplier 0065,1,Up to date,Above ₹1 crore,21,0,0,Active
+999,Supplier 0590,1,Up to date,Above ₹1 crore,31,0,0,Active
+1000,Supplier 0960,1,Up to date,Above ₹1 crore,16,0,0,Active

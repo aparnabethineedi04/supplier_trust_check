@@ -1,0 +1,14 @@
+sign,companies_with_sign,closed_with_sign,closed_without_sign,plain_odds,fair_odds,sign_order
+Accounts two years behind,14326,0.4469,0.0663,11.3817,8.9762,1
+Paid up capital up to ₹1 lakh,296692,0.177,0.0188,11.2302,6.9594,2
+Paid up capital ₹1 to 10 lakh,133580,0.1193,0.0188,7.0708,5.1671,3
+Accounts one year behind,46421,0.2253,0.0663,4.096,3.3393,4
+Paid up capital ₹10 lakh to 1 crore,95846,0.0443,0.0188,2.4217,2.6638,5
+"Under 2 years old, no accounts yet",89415,0.2113,0.0663,3.773,2.3265,6
+Younger than 10 years,365019,0.1693,0.0552,3.487,1.5862,7
+A closed company at the same address,29912,0.1089,0.1279,0.8335,1.2754,8
+One person company,13705,0.2817,0.1231,2.7929,1.228,9
+Accounts three or more years behind,16760,0.0547,0.0663,0.8142,1.0475,10
+Free email address such as Gmail,429003,0.1407,0.0879,1.698,1.0353,11
+Address shared with 10 or more others,25709,0.0858,0.1288,0.6346,0.8767,12
+Never filed accounts,46571,0.2726,0.0663,5.2772,0.7479,13
